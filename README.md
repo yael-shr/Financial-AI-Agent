@@ -102,8 +102,9 @@ jupyter notebook
 ```
 Run notebooks in order:
 
-Financial_Complaints_Classification_Modeling.ipynb
-Financial_AI_Agent_Deployment.ipynb
+1. Financial_Complaints_Classification_Modeling.ipynb
+
+2. Financial_AI_Agent_Deployment.ipynb
 
 ## 📌 Highlights
 - End-to-end ML pipeline
